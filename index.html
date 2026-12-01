@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>EMBERFALL V2 — Survive the Hollow Vale</title>
+<link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" aria-label="EMBERFALL V2: a top-down survival game. Gather wood and stone by day, build a campfire, and survive the Gloomhounds at night."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <div id="touch-ui">
+    <div id="stick"><div id="knob"></div></div>
+    <button class="tbtn" id="btn-ayun" data-hold="swing">AYUN</button>
+    <div class="grid">
+      <button class="tbtn" data-key="Digit1">API</button>
+      <button class="tbtn" data-key="Digit2">OBOR</button>
+      <button class="tbtn" data-key="Digit3">TOMBAK</button>
+      <button class="tbtn" data-key="Digit4">TEMBOK</button>
+      <button class="tbtn" data-key="Digit5">SHELTER</button>
+      <button class="tbtn" data-key="Digit6">MASAK</button>
+      <button class="tbtn" data-key="KeyQ">BERI</button>
+      <button class="tbtn" data-key="KeyF">DAGING</button>
+      <button class="tbtn" data-key="KeyE">KAYU</button>
+      <button class="tbtn" data-key="KeyP">JEDA</button>
+      <button class="tbtn" id="btn-lari" data-toggle="ShiftLeft">LARI</button>
+      <button class="tbtn" data-key="KeyM">SUARA</button>
+    </div>
+    <button class="tbtn" id="btn-batal" data-key="Escape">BATAL</button>
+    <button class="tbtn" id="btn-help" data-key="KeyH">?</button>
+    <button class="tbtn" id="btn-restart" data-key="KeyR">ULANG</button>
+  </div>
+</div>
+<div id="rotate-hint"><div class="big">Putar HP ke landscape</div><div class="small">Game ini dimainkan posisi miring &mdash; tap di sini untuk tetap main posisi tegak</div></div>
+<script>
+document.getElementById('rotate-hint').addEventListener('click', function(){ this.style.display = 'none'; });
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

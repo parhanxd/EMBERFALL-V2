@@ -1,0 +1,7 @@
+{
+  "name": "emberfall-v2",
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
+  "description": "EMBERFALL V2 — survival sandbox (modular JS, HTML5 Canvas, PC + Android)"
+}
